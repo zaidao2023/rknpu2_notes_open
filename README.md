@@ -1,7 +1,7 @@
 # RKNPU2 端侧部署学习笔记
 
 > 作者：**zaidao2023**
-> 配套开源项目：rknpu2_matmul_open —— RK3588 RKNPU2 上直接编程 NPU 寄存器的 LLM 矩阵乘法库（绕过 RKNN 编译器与运行时，直连 Linux `rknpu` DRM 驱动）。
+> 配套开源项目：[rknpu2_matmul_open](https://github.com/happyme531/rknpu2_matmul_open) —— RK3588 RKNPU2 上直接编程 NPU 寄存器的 LLM 矩阵乘法库（绕过 RKNN 编译器与运行时，直连 Linux `rknpu` DRM 驱动）。
 
 本仓库是 **rknpu2_matmul_open 的学习笔记**，以「一章一个 Markdown」组织，按从环境搭建到算子精读、再到量化数学的路径，逐章拆解端侧大模型部署的核心技术。**仅包含 Markdown 文档**，不含 PDF 与构建脚本。
 
@@ -37,7 +37,7 @@
 **这些链接指向开源源码项目，不在本仓库内。** 阅读时如需跳转源码，请先克隆配套项目：
 
 ```bash
-git clone <rknpu2_matmul_open 仓库地址>
+git clone https://github.com/happyme531/rknpu2_matmul_open.git
 ```
 
 克隆后，笔记中的相对路径即可在本地解析。若未克隆，链接作为"源码位置参考"仍有阅读价值。
@@ -45,6 +45,12 @@ git clone <rknpu2_matmul_open 仓库地址>
 ## 环境与构建
 
 笔记中涉及的 WSL2 构建、CPU-only 测试等操作，均以脚本化命令呈现（见阶段 01）。本仓库不包含这些脚本与 PDF 产物，仅保留讲解文档。
+
+## 致谢
+
+本笔记能够成型，完全依托于开源项目 **[rknpu2_matmul_open](https://github.com/happyme531/rknpu2_matmul_open)**——一个面向 RK3588 RKNPU2、直接编程 NPU 寄存器的高性能 LLM 矩阵乘法库。它绕过了 RKNN 编译器与运行时，以最底层的方式展示了端侧 NPU 算子级加速的完整实现，是本笔记精读与推导的全部素材来源。
+
+在此**向该项目的作者 [@happyme531](https://github.com/happyme531) 致以诚挚的感谢**：感谢其将这一深入到寄存器与驱动层的端侧部署实现完整开源，提供了如此高质量的学习样本。本笔记的所有源码引用、行号对照与机制讲解，均基于该项目的代码，特此说明并致谢。
 
 ## 许可
 
