@@ -34,10 +34,14 @@
 
 笔记中大量引用了 `rknpu2_matmul_open` 项目的源码，链接形式为 `rknpu2_matmul_open/src/...` 或 `rknpu2_matmul_open/include/...`，并标注行号（如 `rknpu2_matmul_open/src/rk_npu_core.cpp:409`）。
 
-**这些链接指向开源源码项目，不在本仓库内。** 阅读时如需跳转源码，请先克隆配套项目：
+**版本对齐**：本笔记基于 `rknpu2_matmul_open` 的 commit **`3be24de`**（`3be24de319b140f95d94634f00c0d6f8df5e96b3`，提交信息 `perf(attention): batch M128 LUT work in 2D tiles`）。笔记中的行号均对应该版本；源码演进后行号可能偏移，请以该 commit 为准。
+
+**这些链接指向开源源码项目，不在本仓库内。** 阅读时如需跳转源码，请先克隆配套项目并切到对应 commit：
 
 ```bash
 git clone https://github.com/happyme531/rknpu2_matmul_open.git
+cd rknpu2_matmul_open
+git checkout 3be24de319b140f95d94634f00c0d6f8df5e96b3
 ```
 
 克隆后，笔记中的相对路径即可在本地解析。若未克隆，链接作为"源码位置参考"仍有阅读价值。
@@ -59,4 +63,4 @@ git clone https://github.com/happyme531/rknpu2_matmul_open.git
 ## 说明
 
 - 笔记为个人学习过程中的精读与推导整理，力求与源码实现逐行对应，但不保证与项目后续版本完全一致。
-- 欢迎指出与源码不符之处，可提交 Issue 或 PR 修正。
+- 欢迎指出与源码不符之处，可提交 Issue 或 PR 修正——参与方式见 [贡献指南](./CONTRIBUTING.md)。
