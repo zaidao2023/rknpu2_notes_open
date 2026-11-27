@@ -1,0 +1,7 @@
+# 本仓库仅开源 Markdown 文档；以下非文档产物不纳入版本管理
+*.pdf
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
